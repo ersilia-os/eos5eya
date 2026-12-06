@@ -23,8 +23,8 @@ Output:
 Output Dimension: 13
 Output Consistency: Fixed
 Interpretation: Probability of antimicrobial activity against Escherichia coli 
-  from 12 ChEMBL- and PubChem-trained sub-models, plus a 
-  consensus score weighted by sub-model performance and training-set size.
+  from 12 ChEMBL- and PubChem-trained sub-models, plus a consensus score 
+  weighted by sub-model performance and training-set size.
 Tag:
   - Gram-negative bacteria
   - Antimicrobial activity
@@ -49,8 +49,8 @@ Docker Architecture:
   - AMD64
   - ARM64
 Apptainer: https://models-sif.s3.eu-north-1.amazonaws.com/eos5eya_v5.sif
-Model Size: 675.0
-Environment Size: 7936.0
+Model Size: 696.0
+Environment Size: 7954.0
 Image Size: 3979.54
 Computational Performance 1: 55.51
 Computational Performance 2: 44.17
