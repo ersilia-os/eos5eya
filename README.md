@@ -3,7 +3,7 @@
 Bioactivity prediction of growth inhibition in Escherichia coli, trained as binary (active/inactive) classifiers from publicly available data in ChEMBL and PubChem. Independent models are trained on multiple bioactivity datasets, corresponding to single-point (Inhibition) and dose-response (MIC) assays, among others. A ranking score is provided for each model alongside a combined consensus score.
 
 This model was incorporated on 2026-05-19.
-Last packaged on 2026-11-18.
+Last packaged on 2026-12-06.
 
 ## Information
 ### Identifiers
@@ -52,12 +52,12 @@ _10 of 13 columns are shown_
 ### Resource Consumption
 - **Model Size (Mb):** `696`
 - **Environment Size (Mb):** `7954`
-- **Image Size (Mb):** `3979.54`
+- **Image Size (Mb):** `3987.57`
 
 **Computational Performance (seconds):**
-- 10 inputs: `55.51`
-- 100 inputs: `49.28`
-- 10000 inputs: `1591.2`
+- 10 inputs: `52.8`
+- 100 inputs: `46.38`
+- 10000 inputs: `1538.31`
 
 ### References
 - **Source Code**: [https://github.com/ersilia-os/chembl-antimicrobial-models](https://github.com/ersilia-os/chembl-antimicrobial-models)
